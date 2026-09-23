@@ -7,7 +7,8 @@
   </p>
   <p align="center">
     <a href="https://openaccess.thecvf.com/content/CVPR2026F/papers/Deshmukh_EpiMask_Leveraging_Epipolar_Distance_Based_Masks_in_Cross-Attention_for_Satellite_CVPRF_2026_paper.pdf">Paper</a> |
-    <a href="https://arxiv.org/pdf/2603.21463">Preprint</a>
+    <a href="https://arxiv.org/pdf/2603.21463">Preprint</a> | 
+    <a href="https://deepwiki.com/rahuldeshmukh43/epimask"> <img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"> </a>
     <!-- <a href="https://satdepth.pythonanywhere.com/">Project Page</a> -->
   </p>
 </p>
